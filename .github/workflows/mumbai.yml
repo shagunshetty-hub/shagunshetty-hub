@@ -1,0 +1,43 @@
+name: Mumbai daylight
+on:
+  schedule:
+    - cron: '30 * * * *' # Top of every hour in India
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/mumbai.yml', 'render_mumbai.py', '*.bin']
+permissions:
+  contents: write
+concurrency:
+  group: mumbai-globe
+  cancel-in-progress: false
+jobs:
+  globe:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Render current sunlight and Mumbai marker
+        run: |
+          python -m pip install numpy==2.3.5 Pillow==12.1.1
+          python render_mumbai.py
+      - name: Publish the generated image on its own branch
+        run: |
+          set -euo pipefail
+          ref=refs/heads/mumbai-globe
+          old=$(git ls-remote origin "$ref" | cut -f1)
+          if [ -n "$old" ]; then
+            git fetch --depth=1 origin "$ref"
+            test "$(git ls-tree --name-only "$old")" = 'mumbai.avif'
+            test "$(git log -1 --format=%s "$old")" = 'Generated Mumbai globe'
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          blob=$(git hash-object -w mumbai.avif)
+          tree=$(printf '100644 blob %s\tmumbai.avif\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" -m 'Generated Mumbai globe')
+          git push --force-with-lease="$ref:$old" origin "$commit:$ref"
