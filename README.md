@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Shagun Shetty 👋<br/><sub><sup><code>@shagunshetty-hub</code> · India</sup></sub></h1>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shagunshetty-hub/shagunshetty-hub/mumbai-globe/mumbai.avif" width="300" alt="Rotating Earth opening over India, with a red marker on Mumbai. Lighting updates hourly and the time is shown in IST."/>
+  <img src="https://raw.githubusercontent.com/shagunshetty-hub/shagunshetty-hub/mumbai-globe/mumbai.avif?v=2" width="300" alt="Rotating Earth opening over India, with a red marker on Mumbai. Mumbai, India · IST. Lighting updates hourly."/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shagun-shetty-b7373a358/"><img src="./card.svg" width="820" alt="Shagun Shetty — Windows 11, Python, SQL and AI &amp; Data Science at DY Patil University. Open LinkedIn."/></a>
+  <a href="https://www.linkedin.com/in/shagun-shetty-b7373a358/"><img src="https://shagun-ist-clock.https-github-com-aw-snap-https.workers.dev/card.svg" width="820" alt="Shagun Shetty — live IST clock, Windows 11, Python, SQL and AI &amp; Data Science at DY Patil University. Open LinkedIn."/></a>
 </p>
 
 <p align="center">
