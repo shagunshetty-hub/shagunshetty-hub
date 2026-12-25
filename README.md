@@ -9,14 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://awsnap.dev/globe/pet"><img src="https://awsnap.dev/globe/blip.svg" width="820" alt="Blip, the profile cat — levels up with every cookie, pet and play from visitors. Click the cat to pet it."/></a>
+  <a href="https://maple-shagunshetty.https-github-com-aw-snap-https.workers.dev/pet"><img src="https://maple-shagunshetty.https-github-com-aw-snap-https.workers.dev/maple.svg" width="820" alt="Maple, Shagun’s golden retriever. Give Maple a cookie, a pat or a game of fetch to earn XP."/></a>
   <br/>
-  <a href="https://awsnap.dev/globe/treat"><img src="https://awsnap.dev/globe/btn-cookie.svg" width="260" alt="give Blip a cookie"/></a> <a href="https://awsnap.dev/globe/pet"><img src="https://awsnap.dev/globe/btn-pet.svg" width="260" alt="pet Blip"/></a> <a href="https://awsnap.dev/globe/play"><img src="https://awsnap.dev/globe/btn-play.svg" width="260" alt="play with Blip"/></a>
+  <a href="https://maple-shagunshetty.https-github-com-aw-snap-https.workers.dev/treat"><img src="https://maple-shagunshetty.https-github-com-aw-snap-https.workers.dev/btn-cookie.svg" width="260" alt="give Maple a cookie"/></a> <a href="https://maple-shagunshetty.https-github-com-aw-snap-https.workers.dev/pet"><img src="https://maple-shagunshetty.https-github-com-aw-snap-https.workers.dev/btn-pet.svg" width="260" alt="pet Maple"/></a> <a href="https://maple-shagunshetty.https-github-com-aw-snap-https.workers.dev/play"><img src="https://maple-shagunshetty.https-github-com-aw-snap-https.workers.dev/btn-play.svg" width="260" alt="play with Maple"/></a>
 </p>
 
 <details>
   <summary><sub>· · ·</sub></summary>
-  <p align="center"><sub>Live panels by <a href="https://github.com/aw-snap/live-readme">Tequin Lake (@aw-snap)</a>. The terminal card is adapted from his design. Blip is shared with his profile.</sub></p>
+  <p align="center"><sub>Globe and original panel design by <a href="https://github.com/aw-snap/live-readme">Tequin Lake (@aw-snap)</a>. The terminal card is adapted from his design. Maple is Shagun’s golden retriever with independent counters. Each cookie, pet or play adds 1 XP.</sub></p>
 </details>
 
 <!--
