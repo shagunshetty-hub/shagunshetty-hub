@@ -129,7 +129,7 @@ FRAME=os.environ.get("FRAME","1")=="1"
 TITLE=os.environ.get("TITLE","earth.avif")
 K=W/(300.0*900/820)                     # raster px per SVG-viewBox px (SVG panels: 900 viewBox shown at 820; globe shown at 300)
 TBH=int(round(34*K)) if FRAME else 0    # title strip height
-FOOT=[l.strip() for l in os.environ.get("FOOT",f"Mumbai · {ist:%H:%M} IST").split("|") if l.strip()]
+FOOT=[l.strip() for l in os.environ.get("FOOT","Mumbai, India · IST").split("|") if l.strip()]
 # footer caption sits just under the disc (inside the globe square, over the faint halo margin); the band below only
 # has to hold the gap under the last line.  FOOT_Y = centre of line 0.
 FOOT_Y=int(round(34*K + 0.9*W + 36*K))                                      # title strip + disc bottom (0.5W+0.4W) + 36px
