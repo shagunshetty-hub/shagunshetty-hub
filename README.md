@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Shagun Shetty 👋<br/><sub><sup><code>@shagunshetty-hub</code> · India</sup></sub></h1>
 
 <p align="center">
-  <img src="http://ssh.awsnap.dev/globe/globe.avif" width="300" alt="a live-rendered globe, lit for New Zealand's current time of day — rendered on Tequin Lake's server, re-rendered hourly"/>
+  <img src="https://raw.githubusercontent.com/shagunshetty-hub/shagunshetty-hub/mumbai-globe/mumbai.avif" width="300" alt="Rotating Earth opening over India, with a red marker on Mumbai. Lighting updates hourly and the time is shown in IST."/>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <details>
   <summary><sub>· · ·</sub></summary>
-  <p align="center"><sub>Globe and original panel design by <a href="https://github.com/aw-snap/live-readme">Tequin Lake (@aw-snap)</a>. The terminal card is adapted from his design. Maple is Shagun’s golden retriever with independent counters. Each cookie, pet or play adds 1 XP.</sub></p>
+  <p align="center"><sub>Globe and panels adapted from the original work by <a href="https://github.com/aw-snap/live-readme">Tequin Lake (@aw-snap)</a>. Earth imagery by NASA. Cloud texture by <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), adapted for the <a href="https://github.com/shagunshetty-hub/shagunshetty-hub/blob/main/TEXTURES.md">Mumbai globe</a>. Maple is Shagun’s golden retriever with independent counters. Each cookie, pet or play adds 1 XP.</sub></p>
 </details>
 
 <!--
