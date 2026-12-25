@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="http://ssh.awsnap.dev/globe/card.svg" width="820" alt="Tequin Lake's live fastfetch-style card, setup, languages, hobbies and contact details"/>
+  <a href="https://www.linkedin.com/in/shagun-shetty-b7373a358/"><img src="./card.svg" width="820" alt="Shagun Shetty — Windows 11, Python, SQL and AI &amp; Data Science at DY Patil University. Open LinkedIn."/></a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <details>
   <summary><sub>· · ·</sub></summary>
-  <p align="center"><sub>Live panels by <a href="https://github.com/aw-snap/live-readme">Tequin Lake (@aw-snap)</a>. The card shows Tequin's details and Blip is shared with his profile.</sub></p>
+  <p align="center"><sub>Live panels by <a href="https://github.com/aw-snap/live-readme">Tequin Lake (@aw-snap)</a>. The terminal card is adapted from his design. Blip is shared with his profile.</sub></p>
 </details>
 
 <!--
